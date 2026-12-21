@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horário de Atendimento</title>
+    <link rel="stylesheet" href="base.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="menu">
+            <!-- Aqui vai o seu menu -->
+            <ul>
+                <li><a href="index.html">Página Inicial</a></li>
+                <li><a href="sobre-a-clinica.html">Sobre a Clínica</a></li>
+                <li><a href="horario.html">Horário de Atendimento</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </div>
+
+        <div class="main">
+            <div class="header">
+                <img src="https://plus.unsplash.com/premium_photo-1673953510197-0950d951c6d9?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Médico escrevendo"/>
+            </div>
+    
+            <div class="content">
+						  <table border="1" width="100%" cellpadding="10" cellspacing="0">
+			  <thead>
+			    <tr>
+			      <th colspan="2">Contato e Localização da Clínica</th>
+			    </tr>
+			  </thead>
+			  <tbody>
+			    <!-- Telefones -->
+			    <tr>
+			      <th width="30%" align="left">Telefones de Contato</th>
+			      <td>
+			        <strong>Celular:</strong> (11) 98765-4321<br>
+			        <strong>WhatsApp:</strong> (11) 91234-5678
+			      </td>
+			    </tr>
+			
+			    <!-- Endereço -->
+			    <tr>
+			      <th align="left">Endereço Completo</th>
+			      <td>
+			        Rua das Flores, nº 123 - Centro<br>
+			        São Paulo - SP, CEP: 01001-000
+			      </td>
+			    </tr>
+			
+			    <!-- Mapa -->
+			    <tr>
+			      <th align="left">Localização no Mapa</th>
+			      <td>
+			        <iframe 
+			          src="https://google.com" 
+			          width="100%" 
+			          height="250" 
+			          style="border:0;" 
+			          allowfullscreen="" 
+			          loading="lazy">
+			        </iframe>
+			      </td>
+			    </tr>
+			
+			    <!-- Formulário de Contato -->
+			    <tr>
+			      <th align="left" valign="top">Envie uma Mensagem</th>
+			      <td>
+			        <form action="#" method="post">
+			          <p>
+			            <label for="nome">Nome:</label><br>
+			            <input type="text" id="nome" name="nome" required>
+			          </p>
+			          <p>
+			            <label for="email">E-mail:</label><br>
+			            <input type="email" id="email" name="email" required>
+			          </p>
+			          <p>
+			            <label for="assunto">Assunto:</label><br>
+			            <input type="text" id="assunto" name="assunto" required>
+			          </p>
+			          <p>
+			            <label for="mensagem">Mensagem:</label><br>
+			            <textarea id="mensagem" name="mensagem" rows="5" cols="40" required></textarea>
+			          </p>
+			          <p>
+			            <button type="submit">Enviar</button>
+			            <button type="reset">Limpar</button>
+			          </p>
+			        </form>
+			      </td>
+			    </tr>
+			  </tbody>
+			</table>
+
+            </div>
+    
+            <div class="footer">
+                <p>Desenvolvido por the4rcanist para DIO.me</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
