@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Principal</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div>   
+        <div class="logo">
+            <img src="assets/images/logo.png" width="200"/>
+        </div>
+    </div>
+
+    <div class="bar"></div>
+
+    <div class="content">
+        <div class="sidebar">
+            <h2>Valheim</h2>
+            <ul>
+                <li><a href="#">Links</a></li>
+            </ul>
+        </div>
+
+        <div class="main">
+            <p>Valheim é um jogo de sobrevivência Viking e de mundo aberto. O jogo está disponível na Steam na forma de acesso antecipado, desenvolvido pela desenvolvedora de jogos sueca Iron Gate Studio e publicado pela Coffee Stain Studios.[1][2] O jogo foi lançado em 2 de Fevereiro de 2021 para Microsoft Windows e Linux.[3]
+                <br>
+            A premissa do jogo é que os jogadores são Vikings no pós-vida onde eles tem que criar ferramentas, construir casas e lutar contra inimigos para sobreviver. O jogo utiliza gráficos 3D estilizados com uma perspectiva de terceira pessoa e um sistema de combate inspirado em jogos de ação. Jogabilidade cooperativa com até nove pessoas e PvP opcional também são suportados pelo jogo.[4][5]
+                <br>
+            O jogo foi um sucesso nas primeiras semanas de seu lançamento. Três semanas após seu lançamento, ele havia vendido três milhões de cópias e era um dos jogos mais jogados no Steam</p>
+            <h2>Enredo</h2>
+            <p>Valheim se passa na conhecida história nórdica com seus clichês: guerreiros barbudos, deuses, monstros, trolls... se diferenciando pois aqui Odin criou uma terra de exílio, um décimo reino: Valheim, desligado dos nove reinos conhecidos, e este lugar foi onde seus antigos inimigos foram colocados e deveriam ficar pela eternidade, mas sem a vigia dos deuses, estes inimigos se fortaleceram e organizaram uma rebelião. Para evitar que o pior ocorra, Odin enviou guerreiros humanos de Valhalla para este mundo, afim de que eles pudessem acabar com os planos dos inimigos e restabelecer a ordem no lugar. Após a morte, e agora podendo reviver inúmeras vezes, você é enviado para este lugar, onde irá travar centenas de batalhas para cumprir o objetivo de acabar com os inimigos de Odin.</p>
+            <h2>Mundo do jogo</h2>
+            <p>Valheim mescla os biomas e os varia de região para região, e você pode estar andando em um Prado e simplesmente começar subir uma Montanha ou adentrar na Floresta Negra. O jogo tem a capacidade de criar regiões gigantes e que levará vários minutos para você explorar ou até "sair" dela. Entrar na Floresta Negra e tentar a atravessar pode ser um incrível desafio logístico.
+            O mundo do jogo possui no momento seis biomas cada um com suas características: os Prados, com arvores e grama baixa; a Floresta Negra, repleta de pinheiros e uma escuridão permanente; os Pântanos, onde o chão molhado encobre vários períodos; as frias e perigosas Montanhas, lar dos lobos e dragões; as Planícies, com sua grama baixa e insetos assassinos; e o vasto Oceano, com suas aguas profundas e terríveis perigos como os leviatãs e as serpentes do mar. E ainda há outros três que devem ser adicionados em futuras atualizações.
+
+            O desafio se intensifica ainda mais na exploração do mundo já que o estranho relevo que se espalha por todas regiões do jogo, a vegetação detalhada e densa, arbustos, pedras e obstáculos, são visivelmente intencionais para se criar ambientes várias vezes difíceis de se acessar e gerar um mundo onde você se perderá facilmente caso não preste atenção por onde anda.</p>
+        </div>
+
+        <div class="anchors">
+            <h2>Neste Artigo</h2>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Enredo</a></li>
+                <li><a href="#">Mundo do Jogo</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer">
+
+    </div>
+</body>
+</html>
